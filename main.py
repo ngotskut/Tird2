@@ -13,11 +13,11 @@ import phonenumbers
 from phonenumbers import geocoder
 
 # ================== الإعدادات ==================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8744522940:AAG2BnKHqUZZqbJQooy7hY2Hvm2YVNFnRGE")
-THIRDWAVE_API_KEY = os.getenv("THIRDWAVE_API_KEY", "tw_zoyS-liK1zcUTVmg_c5oSx9MdBNSCMwke3eG70goCW0")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8962462839:AAHm-ORlzyu1GOR3u1IsM7hrJfsws_7OcAs")
+THIRDWAVE_API_KEY = os.getenv("THIRDWAVE_API_KEY", "tw_QT1fO3tPGrW0x0C3vpFldmhImbrLFVEcwkC-HEKEhL4")
 MAIN_ADMIN_ID = 2017794875
 MAIN_ADMIN_USERNAME = "hagouc"
-OTP_GROUP_ID = -1003953419808
+OTP_GROUP_ID = -1003986732668
 SUBSCRIPTION_PRICE = 10.0
 SUBSCRIPTION_DAYS = 30
 
